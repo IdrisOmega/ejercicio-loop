@@ -1,0 +1,13 @@
+
+˜	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(…ÑÈšüÿÿÿÿ8Ò–ÖÉ²3J$d2e2958e-3202-4dc3-a80d-0b257bb12dfe
+˜	java:S117"QRename this local variable to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Î¢àûÿÿÿÿ8Ò–ÖÉ²3J$3d2b5319-600c-47be-b81b-14079ceec03e
+ª
+java:S1488"bImmediately return this expression instead of assigning it to the temporary variable "fahrenheit".(´¤ŸÓşÿÿÿÿ8Ó–ÖÉ²3J$dd099956-9e9e-48ca-a0eb-a24a89c1a691
+]
+java:S1220""Move this file to a named package.8¹§úÖß1J$af377919-ef95-44d6-83d2-d57ca085e6ef
+
+java:S2095"MUse try-with-resources or close this "ExecutorService" in a "finally" clause.(Ùáî©8ä–ÖÉ²3J$2ecf0584-83d7-4cdf-bce6-d83349571ce8
+m	java:S106'"+Replace this use of System.out by a logger.(Àîïı8é–ÖÉ²3J$45708437-0160-404d-8722-18ee9fca0075
+r	java:S106."+Replace this use of System.out by a logger.(Öä€ÿÿÿÿÿ8ê–ÖÉ²3J$acb274dc-9942-4f9a-81f1-8323becf3fae
+m	java:S1060"+Replace this use of System.out by a logger.(¨âÁ8ê–ÖÉ²3J$e0951921-89f5-4886-bd0b-7ba1df161cdb
+m	java:S1063"+Replace this use of System.out by a logger.(Î«È›8ê–ÖÉ²3J$496a0a57-e789-42fd-8120-590a2513d914
